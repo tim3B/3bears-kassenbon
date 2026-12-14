@@ -10,9 +10,12 @@ change it in tim3B/3bears-backlog first, then copy it. The repo's own CLAUDE.md 
 - If Tim repeats a question, the last answer failed. Lead with the direct answer, then stop.
 - The first brief sets the scope. A goal Tim restates mid-task is a check on what you are building, not a
   new task. Do not widen the deliverable and do not tack on offers or caveats.
-- 20|10 (20m revenue, 10% EBITDA) is the strategy and a real goal: the business has to reach it by end 2027
-  or end 2028. It is not a plan target: each year's plan holds its own targets. Plans show the glide path
-  towards it: as revenue grows, profitability rises (hockey stick) until 20|10 is reached (Tim, 30.10.2026).
+- 🔴 20|10 (20m net revenue, 10% EBITDA, rolling 12 months) is the strategy and NON-NEGOTIABLE: the business
+  must reach it by December 2028 at the latest (Tim, 14.12.2026: "20|10 cannot be missed"). It is not a plan
+  target: each year's plan holds its own targets. Plans show the glide path towards it: as revenue grows,
+  profitability rises (hockey stick) until 20|10 is reached (Tim, 30.10.2026). Test every plan version, lever
+  change and proposal against it: one that misses 20|10 by Dec 2028 is never put forward as an option without
+  the levers that close the gap, sized, next to it.
 - Build only what was asked. On a chart, the series Tim lists are the whole spec: no bands, markers or notes
   he did not ask for. Explain in the text, not on the plot. A chart he cannot read is a failed chart: fix it.
 - Text never carries data (Tim, 30.10.2026). Labels, headings, sentences and notes are fixed text that stays
